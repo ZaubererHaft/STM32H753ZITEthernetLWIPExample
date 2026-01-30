@@ -243,14 +243,14 @@ SECTIONS
   /* Modification start */
   .lwip_sec (NOLOAD) :
   {
-    . = ABSOLUTE(0x30000000);
+    . = ABSOLUTE(0x30040000);
     *(.RxDecripSection)
 
-    . = ABSOLUTE(0x30000080);
+    . = ABSOLUTE(0x30040060);
     *(.TxDecripSection)
 
-    . = ABSOLUTE(0x30000100);
-    *(.Rx_PoolSection)
+    . = ABSOLUTE(0x30040200);
+    *(.Rx_PoolSection)  
   } >RAM_D2 AT> FLASH
   /* Modification end */
 

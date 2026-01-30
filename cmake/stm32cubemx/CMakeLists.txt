@@ -8,7 +8,6 @@ set(MX_Defines_Syms
 	USE_HAL_DRIVER 
 	STM32H753xx
     $<$<CONFIG:Debug>:DEBUG>
-	DATA_IN_D1_SRAM
 )
 
 # STM32CubeMX generated include paths
@@ -176,8 +175,7 @@ set(MX_LINK_DIRS
 set(MX_LINK_LIBS 
     STM32_Drivers
     ${TOOLCHAIN_LINK_LIBRARIES}
-    LwIP
-	
+    LwIP	
 )
 # Interface library for includes and symbols
 add_library(stm32cubemx INTERFACE)

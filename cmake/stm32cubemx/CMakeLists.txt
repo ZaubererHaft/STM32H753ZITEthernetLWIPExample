@@ -8,7 +8,7 @@ set(MX_Defines_Syms
 	USE_HAL_DRIVER 
 	STM32H753xx
     $<$<CONFIG:Debug>:DEBUG>
-	DATA_IN_D2_SRAM
+	DATA_IN_D1_SRAM
 )
 
 # STM32CubeMX generated include paths

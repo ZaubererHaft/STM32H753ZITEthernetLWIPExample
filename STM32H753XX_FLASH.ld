@@ -251,7 +251,7 @@ SECTIONS
 
     . = ABSOLUTE(0x30000100);
     *(.Rx_PoolSection)
-  } >RAM_D2
+  } >RAM_D2 AT> FLASH
   /* Modification end */
 
   /* Remove information from the standard libraries */

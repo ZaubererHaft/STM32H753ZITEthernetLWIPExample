@@ -143,17 +143,17 @@ int main(void)
   {
     MX_LWIP_Process();
 
-    if (HAL_GetTick() - started > 1000) {
-      udp_buffer = pbuf_alloc(PBUF_TRANSPORT, strlen(message), PBUF_RAM);
+  // if (HAL_GetTick() - started > 1000) {
+  //   udp_buffer = pbuf_alloc(PBUF_TRANSPORT, strlen(message), PBUF_RAM);
 
-      if (udp_buffer != NULL) {
-        memcpy(udp_buffer->payload, message, strlen(message));
-        udp_send(my_udp, udp_buffer);
-        pbuf_free(udp_buffer);
-      }
+  //   if (udp_buffer != NULL) {
+  //     memcpy(udp_buffer->payload, message, strlen(message));
+  //     udp_send(my_udp, udp_buffer);
+  //     pbuf_free(udp_buffer);
+  //   }
 
-      started = HAL_GetTick();
-    }
+  //   started = HAL_GetTick();
+  // }
 
     /* USER CODE END WHILE */
 

@@ -1,9 +1,9 @@
 # STM32H753ZIT Ethernet+LWIP No RTOS
 
-For all who are trying to set up Ethernet+LWIP using the STM32H753ZIT Nucleo 144 and searching an example for CMake, GCC, CubeMX 6.16.1 and without RTOS.
+For all who are trying to set up Ethernet+LWIP using the STM32H753ZIT Nucleo 144 and searching an example for CMake, GCC, CubeMX 6.16.1 without RTOS.
 
 ## The issues
-Setting up Ethernet and LWIP using CubeMX seams to be easy but there are several things to consider:
+Setting up Ethernet and LWIP using CubeMX seems to be easy but there are several things to consider:
 1) The ethernet driver needs two DMA buffers for Receive and Transmit descriptors
 2) The ethernet driver requires a memory pool (called `Rx buffers` in CubeMX and `Rx_PoolSection` in the generated code with GCC)
 3) LWIP needs its own heap

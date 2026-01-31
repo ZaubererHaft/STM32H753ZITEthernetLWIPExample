@@ -47,7 +47,6 @@ extern "C" {
   */
 /* Nucleo pin and part number defines */
 #define USE_STM32H7XX_NUCLEO
-#define USE_NUCLEO_144
 #define USE_NUCLEO_H753ZI
 
 /* COM define */
